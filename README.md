@@ -123,3 +123,4 @@ Save the styled graph as a GRT template and apply it to each new plot. Reassign 
 Golden Software Grapher and the Grapher name are trademarks of Golden Software LLC. This page is informational and not an official Golden Software publication. Feature names, file formats, and dialog layouts vary by release, so confirm against the build you have installed.
 
 <!-- m:7819573e2d -->
+
